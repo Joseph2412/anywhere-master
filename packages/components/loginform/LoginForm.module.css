@@ -1,0 +1,114 @@
+/* Contenitore centrale: centrato verticalmente e orizzontalmente */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background-color: #ffffff;
+  flex-direction: column;
+}
+
+/* Card form */
+.card {
+  width: 420px;
+  background-color: #ffffff;
+  border: 1px solid #ededed;
+  border-radius: 8px;
+  padding: 32px 16px 16px;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* distanza tra blocchi principali */
+  animation: fadeIn 0.5s ease;
+}
+
+/* Logo in alto */
+.logo {
+  height: 40px;
+  margin-bottom: 0;
+}
+
+/* Titolo */
+.title {
+  width: 100%;
+  margin-bottom: 12px;
+  font-weight: 400;
+  position: relative;
+  font-size: 30px;
+  line-height: 32px;
+  display: inline-block;
+  color: #1f1f1f;
+  text-align: center;
+}
+
+/* Divider con testo "OR" */
+.orDivider {
+  font-weight: 500;
+  color: #999999;
+}
+
+.registerWrapper {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  border: none;
+}
+
+.registerWrapper:hover {
+  cursor: pointer;
+}
+
+.actionButtons {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.secondaryButton {
+  border: none !important;
+  border-color: #d6d7e6;
+  font-weight: 500;
+  color: #1f1f1f;
+  font-weight: 500;
+  border-radius: 6px;
+  height: 32px;
+  transition: all 0.2s ease;
+}
+
+.input {
+  border-color: #d9d9d9 !important;
+}
+
+.input:hover {
+  border: 1px solid;
+}
+.googleButton {
+  background-color: white !important;
+  color: #1f1f1f !important;
+  border: 1px solid #d9d9d9 !important;
+  font-weight: 500;
+  border-radius: 6px;
+  height: 32px !important;
+  transition: all 0.2s ease;
+}
+
+.googleButton:hover,
+.googleButton:focus {
+  background-color: white !important;
+  color: #1f1f1f !important;
+}
+
+.primaryButton {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  height: 32px !important;
+  margin-bottom: 10px !important;
+  margin-top: 20px !important;
+}

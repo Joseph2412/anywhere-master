@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@repo/database/*": ["packages/database/*"],
+      "@repo/database": ["packages/database"],
+      "@types/*": ["packages/types/*"],
+      "@ui/*": ["packages/ui/src/*"],
+      "@components/*": ["packages/components/*"]
+    },
+    "lib": ["DOM", "ES2020"]
+  },
+  "include": [
+    "packages",
+    "packages/types/src"
+  ]
+
+}

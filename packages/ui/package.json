@@ -1,0 +1,34 @@
+{
+  "name": "@repo/ui",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/store/index.ts",
+    "./store/*": "./src/store/*.ts"
+  },
+  "scripts": {
+    "lint": "eslint . --max-warnings 0",
+    "check-types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@types/node": "^22.15.3",
+    "@types/react": "18.0.37",
+    "@types/react-dom": "18.0.11",
+    "eslint": "^9.31.0",
+    "typescript": "5.8.2"
+  },
+  "dependencies": {
+    "@ant-design/icons": "6.0.0",
+    "@repo/hooks": "workspace:*",
+    "antd": "5.13.0",
+    "dayjs": "^1.11.13",
+    "jotai": "^2.8.4",
+    "react": "18.0.0",
+    "react-dom": "18.0.0"
+  },
+  "peerDependencies": {
+    "next": "*"
+  }
+}
